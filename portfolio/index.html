@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Dipak Mahajan | Frontend Developer</title>
+<meta name="description" content="Portfolio of Rahul Dipak Mahajan, a student and aspiring frontend developer building modern, responsive web experiences.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rahulmahajan00714.netlify.app"><meta property="og:title" content="Rahul Dipak Mahajan | Frontend Developer">
+<meta property="og:description" content="Student and aspiring frontend developer. View my projects and get in touch.">
+<meta name="theme-color" content="#080B12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080B12'/%3E%3Ctext x='50' y='70' font-size='60' font-weight='700' text-anchor='middle' fill='%23A855F7' font-family='sans-serif'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Icon sprite (reused across the page) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+</defs></svg>
+
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#home" class="logo">RAHUL PORTFOLIO</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <a href="Rahul_Dipak_Mahajan_Resume.pdf" download class="btn btn--sm">Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="orb orb--a"></div><div class="orb orb--b"></div>
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <span class="badge"><i></i>Available for internship</span>
+      <p class="hello">HELLO, I'M</p>
+      <h1>Rahul Dipak Mahajan</h1>
+      <h2 class="type"><span id="typed"></span><i class="caret"></i></h2>
+      <p class="lead">I build modern, responsive and interactive web experiences.</p>
+      <div class="row">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="Rahul_Dipak_Mahajan_Resume.pdf" download class="btn btn--ghost">Download CV</a>
+      </div>
+      <div class="social" aria-label="Social links">
+        <a href="https://github.com/rahulmahajan00714-netizen" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+        <a href="https://www.linkedin.com/in/rahul-mahajan-10612a444" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+      </div>
+    </div>
+    <div class="hero__img">
+      <div class="ring"><img src="images/rahul.jpg" alt="Photo of Rahul Dipak Mahajan" width="400" height="400"></div>
+      <span class="chip c1">&lt;/&gt;</span><span class="chip c2">{ }</span><span class="chip c3">CSS</span><span class="chip c4">JS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">About Me</h2>
+    <div class="about">
+      <img class="reveal" src="images/rahul.jpg" alt="Photo of Rahul Dipak Mahajan" width="400" height="400" loading="lazy">
+      <div class="reveal">
+        <p>Hi! I'm Rahul, a BCA student at Sitaabai Mangilal Agrrawal Charitable Trusts Institute of Management, Chalisgaon and a web development and cybersecurity enthusiast who enjoys building clean, fast and accessible interfaces.</p>
+        <p><strong>My journey:</strong> I started learning frontend development in 2024 and have been practising HTML, CSS and JavaScript by building real projects.</p>
+        <p><strong>My goals:</strong> I'm looking for an internship or entry-level opportunity where I can apply my programming and web development skills, and build a strong foundation in cybersecurity and software development.</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><h3>3 Projects</h3><p>Portfolio, notes app and Ashtvinayak restaurant website.</p></div>
+      <div class="card reveal"><h3>5 Core Skills</h3><p>HTML, CSS, JavaScript, responsive design and C++.</p></div>
+      <div class="card reveal"><h3>Always Learning</h3><p>Courses, docs and daily practice.</p></div>
+    </div>
+    <div class="card reveal info">
+      <h3>Strengths</h3><ul class="tags"><li>Quick learner</li><li>Problem-solving</li><li>Logical thinking</li><li>Teamwork</li><li>Communication</li></ul>
+      <h3>Languages</h3><ul class="tags"><li>English</li><li>Hindi</li><li>Marathi</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">Skills</h2>
+    <div class="grid5">
+      <article class="card skill reveal"><div class="sicon">&lt;/&gt;</div><h3>HTML5</h3><p>Semantic, accessible markup.</p><div class="bar"><b></b></div><small>Daily use</small></article>
+      <article class="card skill reveal"><div class="sicon">#</div><h3>CSS3</h3><p>Flexbox, Grid, animations.</p><div class="bar"><b></b></div><small>Daily use</small></article>
+      <article class="card skill reveal"><div class="sicon">JS</div><h3>JavaScript</h3><p>DOM, ES6+, async code.</p><div class="bar"><b style="--w:80%"></b></div><small>Growing fast</small></article>
+      <article class="card skill reveal"><div class="sicon">&#9707;</div><h3>Responsive Design</h3><p>Mobile-first layouts.</p><div class="bar"><b></b></div><small>Daily use</small></article>
+      <article class="card skill reveal"><div class="sicon">C++</div><h3>C++</h3><p>Programming fundamentals and problem-solving.</p><div class="bar"><b style="--w:80%"></b></div><small>Core subject</small></article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES & TOOLS -->
+<section id="services" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">What I Can Build</h2>
+    <div class="grid3">
+      <div class="card reveal"><h3>Responsive Websites</h3><p>Clean layouts that look great on phones, tablets and desktops.</p></div>
+      <div class="card reveal"><h3>Landing Pages</h3><p>Fast, focused pages for a business, event or product.</p></div>
+      <div class="card reveal"><h3>Information Websites</h3><p>Multi-section sites for temples, restaurants, colleges and small businesses.</p></div>
+    </div>
+    <h3 class="sub reveal">Design &amp; Office Tools</h3>
+    <ul class="tools reveal"><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe InDesign</li><li>MS Word</li><li>MS Excel</li><li>MS PowerPoint</li></ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">Projects</h2>
+    <div class="grid2" id="pgrid">
+      <article class="card proj" data-cat="website"><img src="images/portfolio.jpg" alt="Screenshot of the responsive personal portfolio website" width="960" height="600" loading="lazy"><div class="pb"><h3>Responsive Personal Portfolio Website</h3><p>Mobile-friendly portfolio website showcasing profile, skills, projects and contact information.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="row"><a class="btn btn--sm" href="https://rahulmahajan00714.netlify.app" target="_blank" rel="noopener">Live Demo</a><a class="btn btn--sm btn--ghost" href="https://github.com/rahulmahajan00714-netizen?tab=repositories" target="_blank" rel="noopener">GitHub Repository</a></div></div></article>
+      <article class="card proj" data-cat="website"><img src="images/notes.svg" alt="Screenshot of the notes taking web app" width="640" height="400" loading="lazy"><div class="pb"><h3>Notes Taking Web App</h3><p>Browser-based notes application with add, edit, delete and search functionality.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="row"><a class="btn btn--sm" href="https://example.com" target="_blank" rel="noopener">Live Demo</a><a class="btn btn--sm btn--ghost" href="https://github.com/rahulmahajan00714-netizen?tab=repositories" target="_blank" rel="noopener">GitHub Repository</a></div></div></article>
+      <article class="card proj" data-cat="website"><img src="images/ashtvinayak.jpg" alt="Screenshot of the Ashtvinayak restaurant website" width="960" height="600" loading="lazy"><div class="pb"><h3>Ashtvinayak Restaurant Website</h3><p>Website for Ashtvinayak Restaurant, Chalisgaon: menu, table reservations, online ordering and live order tracking.</p><ul class="tags"><li>Lovable</li><li>Responsive Design</li></ul><div class="row"><a class="btn btn--sm" href="https://ashtvinayakrestaurant.lovable.app" target="_blank" rel="noopener">Live Demo</a><a class="btn btn--sm btn--ghost" href="https://github.com/rahulmahajan00714-netizen/Ashtvinayak-Restaurant-" target="_blank" rel="noopener">GitHub Repository</a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">Education &amp; Learning Journey</h2>
+    <ol class="tl">
+      <li class="reveal"><span class="dot"></span><time>Pursuing</time><h3>BCA - 2nd Year</h3><p>Sitaabai Mangilal Agrrawal Charitable Trusts Institute of Management, Chalisgaon.</p></li>
+      <li class="reveal"><span class="dot"></span><time>2025</time><h3>12th, Maharashtra State Board</h3><p>Result: 73.80%.</p></li>
+      <li class="reveal"><span class="dot"></span><time>2023</time><h3>10th, Maharashtra State Board</h3><p>Result: 75.20%.</p></li>
+      <li class="reveal"><span class="dot"></span><time>2024 - Present</time><h3>Frontend Learning Journey</h3><p>Learning HTML, CSS and JavaScript by building real projects.</p></li>
+      <li class="reveal"><span class="dot"></span><time>Next goal</time><h3>Certifications</h3><p>Planning to earn certificates in HTML/CSS/JavaScript, Python and cybersecurity fundamentals.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">Contact</h2>
+    <div class="contact">
+      <div class="reveal">
+        <p>Have a project or opportunity in mind? Send a message and I'll get back to you.</p>
+        <p><a href="mailto:rahulmahajan00714@gmail.com">rahulmahajan00714@gmail.com</a></p>
+        <p><a href="tel:+917499592899">+91 74995 92899</a></p>
+        <p>Maharashtra, India</p>
+        <p><a class="btn btn--sm" href="https://wa.me/917499592899?text=Hi%20Rahul%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+        <div class="social">
+          <a href="https://github.com/rahulmahajan00714-netizen" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+          <a href="https://www.linkedin.com/in/rahul-mahajan-10612a444" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+        </div>
+      </div>
+      <form id="form" class="card reveal" novalidate>
+        <label for="name">Name</label><input id="name" name="name" autocomplete="name"><small class="err" data-for="name"></small>
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><small class="err" data-for="email"></small>
+        <label for="subject">Subject</label><input id="subject" name="subject"><small class="err" data-for="subject"></small>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><small class="err" data-for="message"></small>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="status" role="status"></p>
+        <p class="note">Demo form: it validates input only. To actually receive messages, connect a form backend or service such as Formspree, Web3Forms or EmailJS.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><a href="#home" class="logo">RAHUL PORTFOLIO</a><p>Crafting clean, fast and futuristic interfaces.</p></div>
+    <nav aria-label="Footer" class="flinks"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <div class="social">
+      <a href="https://github.com/rahulmahajan00714-netizen" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+      <a href="https://www.linkedin.com/in/rahul-mahajan-10612a444" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="year">2026</span> Rahul Dipak Mahajan. All rights reserved.</p>
+</footer>
+<a class="wa" href="https://wa.me/917499592899?text=Hi%20Rahul%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ic"><use href="#i-chat"/></svg></a>
+<button id="top" class="top" aria-label="Back to top">&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
